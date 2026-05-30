@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Full Stack em formação`**
 
-Olá, me chamo Paulo César e sou programador Front-End. Atualmente, estou aprendendo e criando projetos com HTML, CSS e JavaScript além de iniciar o aprendizado de React e TypeScript. Busco me profissionalizar na área da tecnologia, e com esse perfil, tenho como objetivo, além de compartilhar meus projetos, registrar minha evolução como programador e aplicar a melhoria contínua em minha trajetória.
+Olá, me chamo Paulo César e sou estudante de programação Front-End. Atualmente, estou aprendendo e criando projetos com HTML, CSS e JavaScript além de iniciar o aprendizado de React e TypeScript. Busco me profissionalizar na área da tecnologia, e com esse perfil, tenho como objetivo, além de compartilhar meus projetos, registrar minha evolução como programador e aplicar a melhoria contínua em minha trajetória.
 
 ---
 
